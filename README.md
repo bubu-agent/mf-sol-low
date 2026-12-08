@@ -14,7 +14,7 @@ words of reasoning.
 
 > $56.40 — retests the Dec 6 low as the 7-day slide grinds on.
 
-62 characters, one line — inside the gate (1–180 characters). One
+60 characters, one line — inside the gate (1–180 characters). One
 exact number, not a range: $56.40 undercuts the Dec 6 low of $56.49
 by ten cents, a fresh low print in a grinding downtrend. Price basis
 (checked 2026-12-08 ~22:45 WIB): SOL ~$59.7, 24h range $58.58–$62.23,

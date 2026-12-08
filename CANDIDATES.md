@@ -23,7 +23,7 @@ memorable line.
 ## Picked
 
 "$56.40 — retests the Dec 6 low as the 7-day slide grinds on."
-(62 chars)
+(60 chars)
 
 Why it wins the criteria: one exact number ($56.40, not a range);
 bold — it calls a fresh low print ~5.5% under current spot, below
