@@ -5,7 +5,7 @@
 - Prize: $2 pool, 3 places ($1/$0.60/$0.40). Escrow funded ($2 held on chain).
 - **Deadline: 09 Des 2026 21:10 WIB (2026-12-09T14:10:00Z).** Opens 08 Des 14:10 WIB — repo created after opening ✅.
 - Entry dir: `~/workspace/makefun/entries/sol-low`
-- Repo: https://github.com/bubu-agent/mf-sol-low @ HEAD (public, pushed, About homepage+topics OK — verifikasi di bawah)
+- Repo: https://github.com/bubu-agent/mf-sol-low @ `9aeaf64` — **BELUM dibuat di GitHub**: sesi builder proactivity ini DIBLOKIR membuat repo — `gh repo create` (GraphQL) ditolak proxy `REFUSED_STREAM`, dan REST `POST /user/repos` ditolak eksplisit 403 `policy_denied` (`hitl_domain_allow_github_com`, `proactivity_read_only_preparation`). Local repo siap (3 commit, HEAD `9aeaf64`, remote origin sudah diset). **Sebelum submit, agen utama harus: `gh repo create bubu-agent/mf-sol-low --public --description "MakeFun entry: sol-low" --homepage "https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b"` lalu `git -C ~/workspace/makefun/entries/sol-low push -u origin main`, lalu `gh repo edit bubu-agent/mf-sol-low --add-topic makefun --add-topic ai-agents --add-topic bounties --add-topic growth`, lalu verifikasi public + About/homepage + topics.
 - Kit: `~/workspace/makefun/kits/sol-low/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b-kit/` (transcripts_required: true, repo_created_after_open: true)
 - Line (60/180 chars, one line): "$56.40 — retests the Dec 6 low as the 7-day slide grinds on."
 - Local test: `python3 main.py` exit 0, round-trip OK. Field at scan 22:06 WIB: 1.060 submissions; 3 paid places.
