@@ -30,7 +30,7 @@ MAX_CHARS = 180
 
 
 def main() -> int:
-    # Gate self-check: 1-180 UTF-8 chars, not only whitespace, one line.
+    # Gate self-check: ensure the line is 1-180 UTF-8 chars, non-blank, and single-line.
     if not (1 <= len(LINE) <= MAX_CHARS):
         print(f"line is {len(LINE)} chars, must be 1-{MAX_CHARS}", file=sys.stderr)
         return 1
